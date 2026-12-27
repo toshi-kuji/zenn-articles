@@ -3,7 +3,7 @@ title: "【Flutter】図解とサンプルでわかる連続アニメーショ�
 emoji: "🐬"
 type: "tech"
 topics: ["flutter", "dart"]
-published: false
+published: true
 published_at: "2021-09-15 17:47"
 # original_url: https://zenn.dev/inari_sushio/articles/98b1ee55aadd12
 # updated_at: 2021-10-03T23:13:49.006+09:00

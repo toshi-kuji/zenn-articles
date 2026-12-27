@@ -3,7 +3,7 @@ title: "【Flutter】公式 コミュニティ行動規範（Code of conduct）�
 emoji: "📜"
 type: "idea"
 topics: ["flutter", "dart"]
-published: false
+published: true
 published_at: "2021-09-18 14:31"
 # original_url: https://zenn.dev/inari_sushio/articles/41ef142072524a
 # updated_at: 2021-09-18T14:31:01.052+09:00
