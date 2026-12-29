@@ -3,7 +3,7 @@ title: "ピュアDart / Flutter で Excel ファイルを生成・保存する"
 emoji: "🦖"
 type: "tech"
 topics: ["flutter", "dart"]
-published: false
+published: true
 published_at: "2021-10-24 23:04"
 # original_url: https://zenn.dev/inari_sushio/articles/5e87bfdcda338e
 # updated_at: 2021-10-24T23:33:01.583+09:00
