@@ -3,7 +3,7 @@ title: "Flutter 2.5リリース周りのAPIを研究してみる"
 emoji: "🍗"
 type: "tech"
 topics: ["flutter", "dart"]
-published: false
+published: true
 published_at: "2021-10-05 00:05"
 # original_url: https://zenn.dev/inari_sushio/articles/a65da631a5c6da
 # updated_at: 2021-10-05T17:23:29.954+09:00
