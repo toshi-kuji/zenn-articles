@@ -3,7 +3,7 @@ title: "【Flutter】Routeの正体 ~ PageRouteとHeroアニメーション"
 emoji: "🦸‍♂️"
 type: "tech"
 topics: ["flutter", "dart"]
-published: false
+published: true
 published_at: "2022-01-01 21:55"
 # original_url: https://zenn.dev/inari_sushio/articles/98a094b4faa6cc
 # updated_at: 2022-01-02T16:08:33.126+09:00
