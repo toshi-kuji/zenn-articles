@@ -3,7 +3,7 @@ title: "Surface で Flutter のソースコードを読むと最高だった話"
 emoji: "🏄‍♀️"
 type: "idea"
 topics: ["flutter", "windows"]
-published: false
+published: true
 published_at: "2022-02-12 15:13"
 # original_url: https://zenn.dev/inari_sushio/articles/2b7fef63917f5f
 # updated_at: 2022-02-12T16:14:17.243+09:00
